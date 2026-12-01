@@ -1,4 +1,13 @@
 {
+  "/images/blog/30-day-map-challenge-2026/cover.webp": {
+    "width": 1600,
+    "variants": [
+      640,
+      960,
+      1280
+    ],
+    "og": "/og/blog-30-day-map-challenge-2026-cover.jpg"
+  },
   "/images/blog/gta-map-styles-isle-of-man/02-gta-vi-day.webp": {
     "width": 1080,
     "variants": [

@@ -1,0 +1,345 @@
+---
+title: "#30DayMapChallenge 2026: every map I made in November"
+date: "2026-12-01"
+excerpt: "A map a day for the 2026 #30DayMapChallenge: every map I posted in November, with the text that went out with it and how far each post travelled."
+cover: "/images/blog/30-day-map-challenge-2026/cover.webp"
+tags: ["30DayMapChallenge", "cartography"]
+---
+
+import { ChallengeChart, ChallengeDay, ChallengeIndex, ChallengeStats } from '../../components/MapChallenge/MapChallenge';
+
+Every November, mapmakers around the world make a map a day for the [#30DayMapChallenge](https://30daymapchallenge.com/), each day on a set theme. This year I joined in with the Next Generation Cartographers community and posted every map on LinkedIn. Here they are in order, with the text I posted alongside each one.
+
+<ChallengeIndex />
+
+## The month in numbers
+
+LinkedIn's figures for my profile from 1 November to 1 December, most of them from the challenge posts:
+
+<ChallengeStats />
+
+Day 4, the bird migration map, went furthest: 195,230 impressions and 3,695 engagements, more than a third of all engagements in the month. The supermarkets of Day 23 and the abandoned railways of Day 18 came next, each seen more than 130,000 times.
+
+<ChallengeChart />
+
+## Days 1 to 7
+
+<ChallengeDay day={1}>
+
+That's how I partially learned geography through the football clubs. Because most of them have the names of cities or regions, they are easier to memorize. But looking at the Bundesliga is quite sad... Bayern Munich dominates the league heavily. At least, it is nice to see more teams from East Germany, specifically Union Berlin - a fan-owned and member-controlled club.
+
+The inspiration for this was a post about German path dependence from Tolegen Akynzhanov.
+
+</ChallengeDay>
+
+<ChallengeDay day={2}>
+
+I never knew that traveling by bus was an option until I came to Europe. FlixBus connections here are really impressive, and it is amazing that you have alternatives: trains, buses, and, of course, planes. Where I come from, people usually travel between cities either by train (super slow, often uncomfortable, and with poor connections) or by taxi. No buses between cities, to my knowledge. (Not counting Astana-Kosshy, which is just next to the Astana borders). That's why, on the second day of the challenge, I wanted to highlight how extensive FlixBus's network is. However, looking at the map, some parts of Europe are still poorly covered. The majority of Balkan countries and Ireland catch attention instantly. As far as I know, Ireland has its own bus operator, which might explain this gap.
+
+</ChallengeDay>
+
+<ChallengeDay day={3}>
+
+You've probably heard about the environmental disaster that befell the Aral Sea decades ago. The once fourth-largest lake turned into a puddle and a ship graveyard. But what if I told you that history could repeat itself. This time, with the largest lake on earth?
+
+The northern part of the Caspian Sea is shrinking. New islands are appearing. And to understand why the shallowing begins in the north, it's enough to understand the lake's bathymetry.
+
+The northern part of the lake is only 5-6 meters deep. The central and southern parts of the lake reach 1,000 meters (depth map can be found in Tolegen Akynzhanov post about Caspian bathymetry).
+
+And because the north is so flat, a small change in water inflow can drain a significant area. By 2026, the change in the Caspian Sea would amount to almost 100% of the area of Slovenia compared to 1995.
+
+The main rivers are the Volga and Ural. The Volga supplies approximately 80% of the lake's freshwater. The decline in river water supply, coupled with increased evaporation in a warmer climate, is the main reason for the decline in water levels.
+
+Water levels have receded 30 km from the coastal city of Atyrau over the past two decades, and the process has accelerated since 2015. Some residents of the village of Zhanbai say they could previously see the Caspian shore from their rooftops. Now, there's nothing.
+
+The loss of water also poses a threat to residents of the region, as the water recedes and exposes the land. During windy seasons, this can cause sandstorms and stir up heavy metals and petroleum residues from the former lakebed, which are harmful to health.
+
+Scientists' forecasts are pessimistic. Everything you see in blue on my map, according to some estimates, could dry up by 2100. What can help prevent another natural disaster? At the very least, raise the issue and discuss it.
+
+</ChallengeDay>
+
+<ChallengeDay day={4}>
+
+5 species of birds, GPS- and satellite-based tracking data. It highlights two main corridors of bird movement to and from Africa. The first one is the Strait of Gibraltar, which is predominantly used by the Common crane, Montagu's harrier, Western marsh harrier, and Lesser black-backed gull. These birds do not go deeper into Central or Southern Africa. They just stay in the western part of the Sahara. On the other hand, the white stork forms the second corridor on the map. It goes through the Bosphorus and then into West Asia, to Egypt, where it either stays around East Africa or goes further south to South Africa.
+
+</ChallengeDay>
+
+<ChallengeDay day={5}>
+
+Some time ago, I made a visualization of a 12-month pie chart for Almaty city that showcases all the months/seasons in a pie view. This time, I took that idea and experimented with the whole country. I extracted district-level colors in GEE, averaged across multiple years, and then exported the result as GeoJSON with color values. Then my experience with temporal controls in QGIS was mixed, but I was able to export frames from QGIS, merge them afterward, and add a layout.
+
+The winter comes from the north and covers almost the whole country, leaving only some districts brownish/greyish, and then disappears almost completely when April comes. White regions are found only around mountain ranges in the east and southeast.
+
+Even after winter passes, central and southern Kazakhstan remain orangish. That is because it is covered with a steppe ecosystem, while the north and east turn deep green. And after summer ends, in October-November, a white blanket returns in northern districts and slowly covers the country again.
+
+</ChallengeDay>
+
+<ChallengeDay day={6}>
+
+When we recall England's history, most of the time we'd think about the British Empire, the largest Empire ever to exist, with colonies on almost all continents. But if we take a look at the origins of placenames, they come from different times, languages, and civilisations.
+
+I highlighted 5 distinct classes based on the research and YT shorts I watched the other day:
+
+- Norse, endings: -by, -thorpe, -thwaite, -toft, -beck, -kirk, -holme, -garth, -gill, -keld; prefixes: Kirk-, Thorp-, Thwait-.
+- Roman, endings: -chester, -cester, -caster, -castor, -caistor
+- Norman French, endings: -mont, -mond; prefixes Beau-, Castle-, Mont-, Mount-.
+- Celtic, ending -combe; Cornish prefixes Tre-, Pen-, Pol-, Lan-, Lis-, Bod-, Ros-, Per-, Porth- only inside Cornwall.
+- Old English: -ton, -ham, -ley, -ford, -field, -bury, -wick, -worth, -stead, -ing, -mouth, -bridge and much more.
+
+</ChallengeDay>
+
+<ChallengeDay day={7}>
+
+In today's topic, I want to talk about animals that live high in the mountains, in a very cold climate - Snow leopards, or Panthera uncia. This cat's habitat spans across 12 countries located around the high mountain chains, including the Himalayas, Altai, Pamir and Karakoram. Despite its remarkable adaptation to the harsh conditions of the high mountains, this species is classified as vulnerable.
+
+The history of this predator goes back a long way. As early as 1761, the French naturalist Comte de Buffon described a large cat known as the "ounce," which was recorded as being kept in Persia and used for hunting. However, there's a catch: the Frenchman himself never saw the cat in person, only describing it from stories. In reality, the Persians used cheetahs, and because the two animals resemble each other, confusion arose that snow leopards were used for hunting.
+
+</ChallengeDay>
+
+## Days 8 to 14
+
+<ChallengeDay day={8}>
+
+There is no precise definition of perfect weather; that's why today I want to count it... How many perfect days in European cities? And since this is my map, the perfect day is also defined by me :)
+
+What can we see? Reykjavik probably has its own definition of perfect weather - 0 days. Oslo has a lot of perfect days, surprisingly for a Northern city. But the absolute winner is Lisbon, 88 days so far in 2026.
+
+A perfect day: 18–25 °C, dry, not muggy, mostly sunny, and not windy.
+
+</ChallengeDay>
+
+<ChallengeDay day={9}>
+
+One hundred and one ways to visualize population data. This time it is the Tanaka Cartographic Relief Method, but for population. Kazakhstan is known as a big country (or maybe not known at all), but its population is quite low. The central part is the emptiest region of the country, mostly covered with the steppe ecosystem. The most dense area is the southern part of Central Asia. That region holds deep historical roots as one of the most prosperous regions along the Silk Road routes.
+
+</ChallengeDay>
+
+<ChallengeDay day={10}>
+
+It is past midnight; I have prepared my post and text. And then I saw a post by Justine V. about her day 10 - No AI, which inspired me as well. Is it AI day today, right? But why not go the opposite way, ignore that it is AI day, and just make a map without it.
+
+Don't get me wrong, I use AI quite often to gather and process data, but today I feel like I need to follow Justine's example. Now, in the middle of the night, I will try to make a simple yet interesting map. I feel like my own enemy.
+
+Here we are: oldest universities per country. Also included transcontinental countries and Cyprus.
+
+</ChallengeDay>
+
+<ChallengeDay day={11}>
+
+9 birds, their sounds, and habitat areas from every continent. Some of the birds' songs are the national "voice".
+
+The white-bellied bird is the loudest. Measured at 125 dB.
+
+The northern mockingbird is the state bird in 5 US states and the bird can learn up to 200 songs by copying other birds singing.
+
+African fish eagle's sound is known as "the voice of Africa".
+
+Habitat areas taken from iNaturalist were clipped to land only.
+
+</ChallengeDay>
+
+<ChallengeDay day={12}>
+
+Missiles and drones that were reported by the news and gathered by the VIINA 2.0 project, visualized as 3D hexagons. The war should be stopped as soon as possible. Stay strong to all people who are suffering right now.
+
+</ChallengeDay>
+
+<ChallengeDay day={13}>
+
+I have collected a comprehensive list of awards, competitions, and challenges related to cartography and some data viz (where cartography is accepted). I applied to most of them at some point, so they should be valid. You can find them all in the [Map Awards Calendar](/journal/map-awards). You can save all dates into your calendar. And here, I am listing the 5 upcoming ones:
+
+1. ArcGIS StoryMaps competition. I don't think they need much introduction and advertisement, but still. Esri Annual StoryMap competition and if you win, you get huge respect. The deadline is December 11.
+2. The Webby Awards. It includes Best Data Visualization and an AI Data Visualization. You need to pay to submit. The deadline is December 18.
+3. Atlas of Design vol. VIII. Amazing collection of gorgeous maps. Opportunity to be included and get a free copy of the atlas. The deadline is January 18.
+4. GIS Day Kazakhstan. Local Map and Cake Map award. The deadline is November 19.
+5. CAGIS Map design competition. 2 tracks: for professionals and students. For students, there's a prize pool of 500$. The deadline is January 31.
+
+If you have a suggestion or you want to add something to the map list, add it on the [calendar page](/journal/map-awards) :)
+
+</ChallengeDay>
+
+<ChallengeDay day={14}>
+
+Day 14 went out on Maxime Blondeau's profile, with a French text by Maxime; I made the animation. It builds Grand Paris one building at a time, from 1200 to 2025, each building coloured by the year it was completed: the oldest still standing in blue, the newest in red.
+
+The oldest buildings sit on the Île de la Cité, the Île Saint-Louis and in the Latin Quarter on the left bank. Years come from French land-tax records; buildings without a date are shown in grey.
+
+</ChallengeDay>
+
+## Days 15 to 21
+
+<ChallengeDay day={15}>
+
+Data about metro is always interesting, at least for me. This time, how deep do we go down to the station? If we talk about depth only, the metro takes the funny shape of a roller coaster. Well, in the case of the Budapest metro, the M1 (yellow) line looks absolutely normal. That is the shallowest line among the other 3 lines. It sits around 4 meters deep.
+
+The other 3 lines take a passenger, on average, from 13 to 35 meters. The deepest one is Széll Kálmán tér, on Metro Line M2, located approximately 38.4 meters below street level, which is roughly equivalent to a 12-storey building. Most of the deepest stations of the Budapest metro are located close to the Danube River.
+
+If we look at the depth of the metro stations from the perspective of the relief (keeping in mind geographical features such as the river), then it makes sense why it has a roller coaster shape.
+
+</ChallengeDay>
+
+<ChallengeDay day={16}>
+
+This collaboration is done with Tolegen Akynzhanov and it is quite old project that we worked together 2 years ago for the open data viz contest where we won the first place about the Armenian ruler — Tighranes the Great. This map shows the lands Armenia ever ruled and how long it ruled them.
+
+</ChallengeDay>
+
+<ChallengeDay day={17}>
+
+Very obvious and not really creative topic I chose for today, as I didn't have time to come up with something more original.
+
+Caspian Sea is shared between 5 countries: Azerbaijan (13), Iran (2), Kazakhstan (10), Russia (9), and Turkmenistan (11). 45 lighthouses in total. The oldest one with a date is in Derbent, Dagestan, Russia, dated 1853.
+
+</ChallengeDay>
+
+<ChallengeDay day={18}>
+
+We often see railway maps, but rarely the other side of the coin - demolished or disused railways. The biggest relative loss is in Ireland; nearly 60% of the network is left out. In absolute numbers, France is leading with the loss of 35,909 km. Second in absolute numbers is Germany - 24,293 km.
+
+I like Iceland's consistency: no abandoned or disused railways ;)
+
+</ChallengeDay>
+
+<ChallengeDay day={19}>
+
+Europe's forests split in two. The northern and mountainous areas are mostly covered with conifers, including pine, spruce, and fir. Most of the lowlands in the Balkans are broadleaf (oak and beech).
+
+Surprisingly, Cyprus has 71% conifers. Its forests are mostly Turkish pine and black pine.
+
+The triangular shape on the south-western coast of France is the Landes Forest, one of the largest planted forests in Europe.
+
+The north and the mountains are naturally green, and the lowland south is naturally gold. The problem is lowland Central Europe.
+
+Between the 18th and 20th centuries, its natural oak and beech forests were replaced with fast-growing spruce and pine, a process called sprucification. It became a monoculture and is facing severe environmental issues, like drought, soil erosion, storms, and fires, among other problems.
+
+What solved a wood shortage back then has become a problem governments are trying to fix today. Forestry agencies proposed a Waldumbau (forest conversion). The goal is to turn forests into mixed, climate-resilient forests.
+
+\* Pine in the title is shorthand. It also includes spruce, fir, larch, cypress, and others.
+
+\*\* The data is from 2018, so it does not take into account storm events that happened after 2018.
+
+</ChallengeDay>
+
+<ChallengeDay day={20}>
+
+No "thoughtful" text this time. Just a map experiment about bees with hexagons.
+
+</ChallengeDay>
+
+<ChallengeDay day={21}>
+
+The Paris metro was opened in 1900 to better connect the city, excluding the suburbs. It was actively growing and by 1939 the city already had 14 lines with 270 stations and 166 km, which is more than half of today's network. Today's numbers are 16 lines, 317 stations and 227 km. These figures are counted by RATP, company that operates the metro; however, it does not match with the numbers of the City of Paris: 16 lines, 249 km of lines and 319 nominal stations. The reason is a different way of counting double-named stations and sections run by other bodies. The next goal for the Paris metro is the Grand Paris Express, which adds 4 new metro lines (15, 16, 17 and 18) around the Île-de-France region, outside the Paris city limits. The full network is supposed to be completed in 2031.
+
+A serious weakness of the Paris metro is accessibility. The network generally has poor accessibility because most stations were built underground before ease of access was considered.
+
+\* The schematic map is not official; it was drawn by me, not traced from the RATP map, but used as a reference.
+
+</ChallengeDay>
+
+## Days 22 to 30
+
+<ChallengeDay day={22}>
+
+Expecting to see a lot of Spilhaus or Dymaxion projection, or maybe Heart projection. But I found out about the Butterfly projection and I made a map of the butterfly habitat area.
+
+The Waterman "Butterfly" World map is a projection created by Steve Waterman and published in 1996. A projection has some variations: it can be linked at the North Pacific or North Atlantic oceans.
+
+For his work, Steve used the butterfly map principle first developed by Bernard Cahill in 1909. But Cahill's version was more oriented toward using real and practical forms that can be shown physically. As an idea, he took his rubber ball and placed it in a butterfly shape. Waterman's idea was to connect closely located sphere centers to get the convex hull.
+
+- Monarch
+- Painted lady
+- Blue morpho
+- Glasswing
+- Swallowtail
+- Apollo
+- African giant swallowtail
+- Queen Alexandra's birdwing
+- Long-tailed blue
+- Ulysses butterfly
+- Great purple emperor
+
+Let me know if you'd like to have a high-quality PDF version for printing or a printed version (not 100%) :)
+
+</ChallengeDay>
+
+<ChallengeDay day={23}>
+
+I have calculated how supermarket chains in Germany share the population and who is leading where by Bundesländer. The calculation was a simple method in QGIS using nearest-store-by-drive-time.
+
+I have chosen 7 chain supermarkets that are popular in Germany. The absolute leader is Edeka, followed by Netto and Rewe to round out the top 3. Both Aldi's are placed last 2.
+
+By Bundesländer, only 3 supermarkets show up, and these three are the top 3. Edeka is heavily dominating in the south with 7 states, while Netto is popular in the east with 7 states as well. Rewe takes only 2 states: Hesse and Bremen. The big chunks of Lidl can also be seen in the east, with a big presence in Mecklenburg-Vorpommern.
+
+</ChallengeDay>
+
+<ChallengeDay day={24}>
+
+The Central Asian railway network looks very sparse. The data is built on open source and its quality might not be 100%.
+
+</ChallengeDay>
+
+<ChallengeDay day={25}>
+
+Closer to the finish, harder to come up with something interesting. This time is just a poster print of Vienna.
+
+</ChallengeDay>
+
+<ChallengeDay day={26}>
+
+North California gets enough precipitation, while the South region stays low and dry. About 75% vs. 25% between regions. But demand comes from the more populated cities: LA, San Diego. That mismatch is why the state built California’s State Water Project (SWP) and Central Valley Project (CVP). Massive and powerful networks that bring the water across the state to cities, farmlands, etc.
+
+</ChallengeDay>
+
+<ChallengeDay day={27}>
+
+One of Europe's most heavily populated rivers is the Rhine. Based on Kontur data, around 22 million people live within the 20 km band on both sides of the river.
+
+The most populated city is Cologne; however, it is not the highest peak. Rotterdam and Düsseldorf have much taller hexagons, yet smaller population.
+
+I used only main river as filter and cities that sits on the river or within 10 km from the river. Previous version included Zurich, which sits within the 20 km band, but people complained that it is not Rhine river.
+
+Another thing is labelling. It is too dense to put a threshold of all cities 100k+. And if I put higher threshold, than anything from Strassbourg and Alpine Rhine is empty. So, I kept it 100k+ but not every city to avoide visual clutter in a German part of Rhine.
+
+</ChallengeDay>
+
+<ChallengeDay day={28}>
+
+About 1,000 people aged 15+ in each of 44 European and transcontinental countries are asked every year to rate their own lives from 0 (worst possible) to 10 (best possible).
+
+The question is not really about happiness, but about life as a whole. Each country's score is the average answer.
+
+The scores average three years of surveys, 2023–2025, and were published this year in the World Happiness Report 2026.
+
+The report uses six factors to explain the scores: GDP per capita, healthy life expectancy, social support, freedom to make life choices, generosity and perceptions of corruption. The last four come from the same Gallup survey; GDP and life expectancy come from the World Bank and the WHO.
+
+The Nordic countries and the Netherlands lead, all scoring above 7. Luxembourg and Switzerland are the only other countries above 7.
+
+Western Europe is fairly close together, mostly above 6.5. Portugal is the exception at 6.03.
+
+Portugal isn't poor, unhealthy or unfree by European standards. Its low score comes from very low trust in institutions, plus a gap the report's factors can't explain.
+
+In Eastern Europe and the Balkans, Kosovo shines brightest (6.91), with Serbia and Romania close behind.
+
+Kosovo is poorer than Germany, yet scores about the same. People there rate their lives much higher than income, health and institutions would predict.
+
+Ukraine, a country at war, comes last in Europe at 4.66. Finland tops both Europe and the world at 7.76.
+
+These scores are a simplified picture. A full analysis would need much more than one number per country, but they're a good overview.
+
+</ChallengeDay>
+
+<ChallengeDay day={29}>
+
+Didn't have enough inspiration to do something more original. So, I just built on my previous maps.
+
+Sea surface temperature on 16 November 2026 compared with the 1991–2020 average in the Spilhaus projection. It clearly highlights high temperatures running along the equator in the eastern Pacific.
+
+</ChallengeDay>
+
+<ChallengeDay day={30}>
+
+Kazakhstan has been arguing about the clock since March 2024, when the whole country moved to a single time zone, UTC+5. On the same winter evening, the sun sets at 18:01 in Aktau but at 15:30 in Oskemen, two and a half hours apart. In the east, people now head home from work in the dark, and many of them want their old time zone back.
+
+Last map of the challenge. 30 days.
+
+</ChallengeDay>

@@ -1,0 +1,638 @@
+{
+  "totals": {
+    "to": "2026-12-01",
+    "impressions": 1046056,
+    "reached": 494126,
+    "engagements": 9933,
+    "newFollowers": 1037,
+    "followers": 3096,
+    "from": "2026-11-01"
+  },
+  "days": [
+    {
+      "day": 1,
+      "theme": "Points",
+      "title": "Bundesliga champions for the last 25 years",
+      "date": "2026-11-01",
+      "url": "https://www.linkedin.com/posts/karasu_1-day-1-bundesliga-champions-for-the-ugcPost-7522688185651388417-Mht2",
+      "impressions": 32107,
+      "engagements": 223,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day01.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "/images/blog/30-day-map-challenge-2026/day01-poster.webp",
+        "sound": false,
+        "alt": "Animated map of Germany: every Bundesliga club since 1991/92 by home state, with the champion of each season"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day01-thumb.webp",
+      "sources": "Wikipedia, geoboundaries",
+      "tools": ""
+    },
+    {
+      "day": 2,
+      "theme": "Lines",
+      "title": "Flix routes in one day",
+      "date": "2026-11-02",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-map-ugcPost-7522976725765640193-wYqw",
+      "impressions": 2744,
+      "engagements": 41,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day02.mp4",
+        "width": 720,
+        "height": 1280,
+        "poster": "/images/blog/30-day-map-challenge-2026/day02-poster.webp",
+        "sound": false,
+        "alt": "Animated map of Europe at night: every FlixBus trip of one day moving along its route, with a clock"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day02-thumb.webp",
+      "sources": "Official Flix GTFS, OSM, MODIS",
+      "tools": "QGIS, Figma, Claude"
+    },
+    {
+      "day": 3,
+      "theme": "Polygons",
+      "title": "Caspian Sea is drying",
+      "date": "2026-11-03",
+      "url": "https://www.linkedin.com/posts/karasu_3day-3-caspian-sea-is-drying-polygons-share-7523150690060500992-dIPI",
+      "impressions": 11907,
+      "engagements": 165,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day03.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day03-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day03.webp 1080w",
+        "alt": "Map of the northern Caspian Sea: about 19,500 km² of 1995 sea is dry land in 2026, compared with the area of Slovenia"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day03-thumb.webp",
+      "sources": "The Times of Central Asia, Landsat, Sentinel, OSM, Euronews",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 4,
+      "theme": "Clusters",
+      "title": "Bird Migration across Europe and Africa",
+      "date": "2026-11-04",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-hireme-ugcPost-7523555296904888320-7MJx",
+      "impressions": 195230,
+      "engagements": 3695,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day04.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "/images/blog/30-day-map-challenge-2026/day04-poster.webp",
+        "sound": false,
+        "alt": "Animated map of Europe and Africa: tracked white storks, common cranes, harriers and gulls migrating month by month"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day04-thumb.webp",
+      "sources": "OSM, Movebank, INBO",
+      "tools": "QGIS, Figma, Da Vinci",
+      "credits": [
+        "Inspired by Esri Deutschland map Nature's flight plans",
+        "Bird photos (Wikimedia Commons):",
+        "White stork by Moroccan spotter, CC0",
+        "Common crane by MinoZig, CC BY-SA 4.0",
+        "Montagu's harrier by Charles J. Sharp, CC BY-SA 4.0",
+        "Western marsh harrier by Charles J. Sharp, CC BY-SA 4.0",
+        "Lesser black-backed gull by Henriok / Fredrik Dolk, public domain"
+      ]
+    },
+    {
+      "day": 5,
+      "theme": "Senses: Sight",
+      "title": "Kazakhstan as seen from satellite",
+      "date": "2026-11-05",
+      "url": "https://www.linkedin.com/posts/karasu_5day-5-kazakhstan-as-seen-from-satellite-ugcPost-7523883819658317824-4pj6",
+      "impressions": 3614,
+      "engagements": 100,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day05.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "/images/blog/30-day-map-challenge-2026/day05-poster.webp",
+        "sound": false,
+        "alt": "Animated relief map of Kazakhstan: each district coloured by its satellite surface colour, month by month through a year"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day05-thumb.webp",
+      "sources": "OSM, MODIS",
+      "tools": "GEE, QGIS, DaVinci"
+    },
+    {
+      "day": 6,
+      "theme": "Vintage",
+      "title": "English settlements origins",
+      "date": "2026-11-06",
+      "url": "https://www.linkedin.com/posts/karasu_6-day-6-english-settlements-origins-share-7524285366485598208-lXvR",
+      "impressions": 3468,
+      "engagements": 95,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day06.webp",
+        "width": 800,
+        "height": 1000,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day06-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day06.webp 800w",
+        "alt": "Vintage-style map of England with place names coloured by origin: Norse, Roman, Norman French, Celtic and Old English"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day06-thumb.webp",
+      "sources": "GeoNames, OSM, YT shorts Virginia Beowulf (info & idea)",
+      "tools": "Python (with Claude), QGIS, Figma",
+      "credits": [
+        "Illustration generated in Google"
+      ]
+    },
+    {
+      "day": 7,
+      "theme": "10 minute map",
+      "title": "Snow Leopard habitat",
+      "date": "2026-11-07",
+      "url": "https://www.linkedin.com/posts/karasu_7-day-7-snow-leopard-habitat-10-minute-share-7524639190886719488-KGlg",
+      "impressions": 7917,
+      "engagements": 178,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day07.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day07-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day07.webp 1080w",
+        "alt": "Map of where snow leopards live across 12 countries of Central and South Asia, about 5,000 left in the wild"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day07-thumb.webp",
+      "sources": "IUCN, Natural Earth Data",
+      "tools": "QGIS, Figma",
+      "credits": [
+        "Photo: Eric Kilby · CC BY-SA 2.0 · Wikimedia Commons"
+      ]
+    },
+    {
+      "day": 8,
+      "theme": "Utopia",
+      "title": "Perfect weather days in European cities",
+      "date": "2026-11-08",
+      "url": "https://www.linkedin.com/posts/karasu_8-day-8-perfect-weather-days-in-european-share-7524999745904390144-mwaD",
+      "impressions": 32244,
+      "engagements": 162,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day08.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day08-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day08.webp 1080w",
+        "alt": "Map of European cities sized by perfect weather days in 2026, with Lisbon first and Reykjavik at zero"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day08-thumb.webp",
+      "sources": "OSM, ERA5 & Copernicus via Open-Meteo",
+      "tools": "Python (Claude), QGIS, Figma"
+    },
+    {
+      "day": 9,
+      "theme": "Urban-rural",
+      "title": "How empty is Central Asia?",
+      "date": "2026-11-09",
+      "url": "https://www.linkedin.com/posts/karasu_9-day-9-how-empty-is-central-asia-share-7525371923027927040-6Y3S",
+      "impressions": 6632,
+      "engagements": 116,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day09.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day09-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day09.webp 1080w",
+        "alt": "Population of Central Asia drawn as glowing Tanaka contours, bright in the south and dark across central Kazakhstan"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day09-thumb.webp",
+      "sources": "OSM, GHSL - It uses modelled population data",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 10,
+      "theme": "Prompting only",
+      "title": "Oldest Universities in Europe per country",
+      "date": "2026-11-10",
+      "url": "https://www.linkedin.com/posts/karasu_day-10-oldest-universities-in-europe-share-7525724608998735872-46ua",
+      "impressions": 24302,
+      "engagements": 98,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day10.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day10-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day10.webp 1080w",
+        "alt": "Map of Europe coloured by the founding year of each country's oldest university, from Bologna in 1088 to Luxembourg in 2003"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day10-thumb.webp",
+      "sources": "Wikipedia, Wikidata, the university's own statements on the website",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 11,
+      "theme": "Senses: Sound",
+      "title": "Bird sounds with famous voices",
+      "date": "2026-11-11",
+      "url": "https://www.linkedin.com/posts/karasu_11-day-11-bird-sounds-with-famous-voices-ugcPost-7526072388741111808-7SUX",
+      "impressions": 12452,
+      "engagements": 312,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day11.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "/images/blog/30-day-map-challenge-2026/day11-poster.webp",
+        "sound": true,
+        "alt": "World map of nine birds' habitats; each bird's song plays as its range lights up"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day11-thumb.webp",
+      "sources": "iNaturalist, Natural Earth",
+      "tools": "QGIS, DaVinci (Claude)"
+    },
+    {
+      "day": 12,
+      "theme": "Power",
+      "title": "Reported strikes landed on Ukraine",
+      "date": "2026-11-12",
+      "url": "https://www.linkedin.com/posts/karasu_12day-12-reported-strikes-landed-on-share-7526445849028161536-necP",
+      "impressions": 3491,
+      "engagements": 67,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day12.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day12-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day12.webp 1080w",
+        "alt": "3D hexagon map of Ukraine: columns rise where air, drone and artillery strikes were reported, February 2022 to November 2026"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day12-thumb.webp",
+      "sources": "Zhukov, Yuri and Natalie Ayers (2023). \"VIINA 2.0: Violent Incident Information from News Articles on the 2022 Russian Invasion of Ukraine.\" Cambridge, MA: Harvard University.",
+      "tools": "QGIS, Blender, Figma"
+    },
+    {
+      "day": 13,
+      "theme": "Interactions",
+      "title": "All map- and viz-related awards on the map",
+      "date": "2026-11-13",
+      "url": "https://www.linkedin.com/posts/karasu_13day-13-all-map-and-viz-related-awards-share-7526803954735788032-EgAn",
+      "impressions": 725,
+      "engagements": 16,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day13.webp",
+        "width": 1440,
+        "height": 745,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day13-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day13.webp 1440w",
+        "alt": "The Map Awards Calendar: cartography and data visualization awards pinned on an antique-style world map, with the list of deadlines beside it"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day13-thumb.webp",
+      "sources": "",
+      "tools": ""
+    },
+    {
+      "day": 14,
+      "theme": "Borgesian map",
+      "title": "Grand Paris, building by building, from 1200 to today",
+      "date": "2026-11-14",
+      "url": "https://www.linkedin.com/posts/maxime-blondeau-a71b6521_louvre-bangkok-paris-activity-7527277550843183105-35pr",
+      "impressions": null,
+      "engagements": null,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day14.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "/images/blog/30-day-map-challenge-2026/day14-poster.webp",
+        "sound": false,
+        "alt": "Animated map of Grand Paris built up building by building from 1200 to 2025, the oldest in blue and the newest in red, with a chart of buildings completed per year"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day14-thumb.webp",
+      "sources": "BDNB 2026 (CSTB), IGN BD TOPO, OpenStreetMap",
+      "tools": "",
+      "postedBy": "Maxime Blondeau"
+    },
+    {
+      "day": 15,
+      "theme": "Inside out",
+      "title": "How deep is Budapest Metro",
+      "date": "2026-11-15",
+      "url": "https://www.linkedin.com/posts/karasu_15-day-15-how-deep-is-budapest-metro-ugcPost-7527566844224892928-QCjQ",
+      "impressions": 1397,
+      "engagements": 30,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day15.mp4",
+        "width": 720,
+        "height": 1280,
+        "poster": "/images/blog/30-day-map-challenge-2026/day15-poster.webp",
+        "sound": false,
+        "alt": "Animated 3D view of the Budapest metro lines at true station depth, the deepest at Széll Kálmán tér, 38.4 m"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day15-thumb.webp",
+      "sources": "OSM, metros.hu, Wikipedia",
+      "tools": "QGIS, Blender"
+    },
+    {
+      "day": 16,
+      "theme": "Collaborative map",
+      "title": "Every land Armenia ever ruled",
+      "date": "2026-11-16",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7527907133158285312-x1yS",
+      "impressions": 9240,
+      "engagements": 100,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day16.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day16-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day16.webp 1080w",
+        "alt": "Map of every land Armenia ever ruled, shaded by how many years each was under Armenian rule"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day16-thumb.webp",
+      "sources": "Natural Earth, Wikipedia, OpenHistoricalMap, Hewsen 2001, GEBCO, SRTM",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 17,
+      "theme": "Light & dark",
+      "title": "Caspian Sea Lighthouses",
+      "date": "2026-11-17",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7528264653769154560-dDD3",
+      "impressions": 1838,
+      "engagements": 65,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day17.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day17-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day17.webp 1080w",
+        "alt": "Night map of the Caspian Sea with its 45 lighthouses glowing along the coasts of five countries"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day17-thumb.webp",
+      "sources": "OSM, Wikidata, Lighthouse Directory",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 18,
+      "theme": "NULL",
+      "title": "Abandoned and Disused Railways of Europe",
+      "date": "2026-11-18",
+      "url": "https://www.linkedin.com/posts/karasu_18-day-18-abandoned-and-disused-railways-share-7528649575147151360-j3kq",
+      "impressions": 136484,
+      "engagements": 508,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day18.webp",
+        "width": 1080,
+        "height": 1440,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day18-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day18.webp 1080w",
+        "alt": "Map of Europe's abandoned and disused railway lines in red and blue, with the share of each network lost"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day18-thumb.webp",
+      "sources": "OSM",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 19,
+      "theme": "Senses: Smell",
+      "title": "Smell of pine in Europe",
+      "date": "2026-11-19",
+      "url": "https://www.linkedin.com/posts/karasu_19-day-19-smell-of-pine-in-europe-share-7528982031838437376-xsod",
+      "impressions": 61402,
+      "engagements": 572,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day19.webp",
+        "width": 1080,
+        "height": 1440,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day19-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day19.webp 1080w",
+        "alt": "Map of Europe's forests by leaf type: conifers in green across the north and the mountains, broadleaf in gold in the south"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day19-thumb.webp",
+      "sources": "Copernicus HRL Dominant Leaf Type 2018 (EEA), Natural Earth, Mapzen Terrain Tiles",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 20,
+      "theme": "Hexagons",
+      "title": "Beehives in Europe",
+      "date": "2026-11-20",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-share-7529371652325871616-lzWi",
+      "impressions": 5931,
+      "engagements": 207,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day20.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day20-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day20.webp 1080w",
+        "alt": "Hexagon map of beehives in the EU, each honeycomb cell 25,000 hives, filled in like a comb"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day20-thumb.webp",
+      "sources": "European Commission, Honey Market Presentation, Natural Earth",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 21,
+      "theme": "OpenStreetMap",
+      "title": "Paris metro morph animation",
+      "date": "2026-11-21",
+      "url": "https://www.linkedin.com/posts/karasu_21-day-21-paris-metro-morph-animation-ugcPost-7529760503082934272-0cNP",
+      "impressions": 1598,
+      "engagements": 52,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day21.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "/images/blog/30-day-map-challenge-2026/day21-poster.webp",
+        "sound": false,
+        "alt": "Animation of the Paris metro morphing between its real geography and a schematic map"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day21-thumb.webp",
+      "sources": "OpenStreetMap",
+      "tools": "QGIS, Figma, d3"
+    },
+    {
+      "day": 22,
+      "theme": "Projections",
+      "title": "Where Butterflies Live in a Butterfly Projection",
+      "date": "2026-11-22",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7530114133237637120-Gvua",
+      "impressions": 4632,
+      "engagements": 131,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day22.webp",
+        "width": 1440,
+        "height": 810,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day22-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day22.webp 1440w",
+        "alt": "World map in Waterman's butterfly projection showing the habitats of eleven butterfly species"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day22-thumb.webp",
+      "sources": "IUCN, GBIF: The Global Biodiversity Information Facility, iNaturalist, MODIS, Natural Earth",
+      "tools": "QGIS (custom plugin for the projection written by claude / or using d3 library for projection), Figma"
+    },
+    {
+      "day": 23,
+      "theme": "Senses: Taste",
+      "title": "Supermarket chain share in Germany is dominated by Edeka",
+      "date": "2026-11-23",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7530425923305865217-WRYV",
+      "impressions": 155283,
+      "engagements": 314,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day23.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day23-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day23.webp 1080w",
+        "alt": "Map of Germany coloured by the nearest supermarket chain by drive time, Edeka in the south and Netto in the east"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day23-thumb.webp",
+      "sources": "OpenStreetMap",
+      "tools": "QGIS, Figma, PostGIS (pgrouting)"
+    },
+    {
+      "day": 24,
+      "theme": "Network",
+      "title": "Evolution of the railway in Central Asia",
+      "date": "2026-11-24",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-ugcPost-7530855455183634433-pCXC",
+      "impressions": 11090,
+      "engagements": 134,
+      "media": {
+        "kind": "video",
+        "src": "/videos/30-day-map-challenge-2026/day24.mp4",
+        "width": 720,
+        "height": 900,
+        "poster": "/images/blog/30-day-map-challenge-2026/day24-poster.webp",
+        "sound": false,
+        "alt": "Animated map of Central Asia's railway network growing from 1879 to 2025, with a running length counter"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day24-thumb.webp",
+      "sources": "OpenStreetMap, OpenHistoricalMap, Wikipedia, Natural Earth",
+      "tools": "QGIS, Figma, ffmpeg (Claude)"
+    },
+    {
+      "day": 25,
+      "theme": "Is this a map?",
+      "title": "Vienna city poster",
+      "date": "2026-11-25",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7531187405685460992-0M5I",
+      "impressions": 5502,
+      "engagements": 221,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day25.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day25-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day25.webp 1080w",
+        "alt": "Poster of Vienna drawn from OpenStreetMap buildings and streets in dark red on cream, with the skyline above"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day25-thumb.webp",
+      "sources": "OpenStreetMap",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 26,
+      "theme": "Water",
+      "title": "Where it rains and snows in California",
+      "date": "2026-11-26",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7531512130458816512-H382",
+      "impressions": 18384,
+      "engagements": 319,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day26.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day26-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day26.webp 1080w",
+        "alt": "3D map of California's average yearly precipitation, 1991 to 2020: wet in the north, dry in the south"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day26-thumb.webp",
+      "sources": "Natural Earth, PRISM Climate group, NOAA ETOPO1, Copernicus dem",
+      "tools": "QGIS, Figma, Blender"
+    },
+    {
+      "day": 27,
+      "theme": "New tool",
+      "title": "Population along the Rhine River",
+      "date": "2026-11-27",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7532070685955780608-Yk7U",
+      "impressions": 61319,
+      "engagements": 294,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day27.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day27-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day27.webp 1080w",
+        "alt": "3D hexagon map of population density within 10 km of the Rhine, from the Alps to Rotterdam: 22 million people"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day27-thumb.webp",
+      "sources": "Kontur, Natural Earth",
+      "tools": "Affinity, Blender, RustGIS"
+    },
+    {
+      "day": 28,
+      "theme": "Senses: Feeling",
+      "title": "Happiness ranking in Europe",
+      "date": "2026-11-28",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7532224405360283648-Esbt",
+      "impressions": 42993,
+      "engagements": 81,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day28.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day28-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day28.webp 1080w",
+        "alt": "Map of Europe coloured by life evaluation scores, 2023 to 2025: the Nordic countries highest, Ukraine lowest"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day28-thumb.webp",
+      "sources": "The Gallup World Poll, World Happiness Report 2026",
+      "tools": "QGIS, Figma"
+    },
+    {
+      "day": 29,
+      "theme": "Raster",
+      "title": "Ocean Fever",
+      "date": "2026-11-29",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7532629763547439105-mPUN",
+      "impressions": "1731",
+      "engagements": 53,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day29.webp",
+        "width": 1080,
+        "height": 1920,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day29-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day29.webp 1080w",
+        "alt": "Sea surface temperature on 16 November 2026 against the 1991 to 2020 normal in the Spilhaus projection, with El Niño warmth along the equatorial Pacific"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day29-thumb.webp",
+      "sources": "NOAA OISST, Globcurrent",
+      "tools": "QGIS, Figma, Python (Claude)"
+    },
+    {
+      "day": 30,
+      "theme": "Pen & paper",
+      "title": "When the sun sets in Kazakhstan",
+      "date": "2026-11-30",
+      "url": "https://www.linkedin.com/posts/karasu_30daymapchallenge-30daymapchallenge2026-share-7532960299411337216-MBt8",
+      "impressions": "52656",
+      "engagements": 446,
+      "media": {
+        "kind": "image",
+        "src": "/images/blog/30-day-map-challenge-2026/day30.webp",
+        "width": 1080,
+        "height": 1350,
+        "srcSet": "/images/blog/30-day-map-challenge-2026/day30-w640.webp 640w, /images/blog/30-day-map-challenge-2026/day30.webp 1080w",
+        "alt": "Hand-drawn map of Kazakhstan with sunset times on a winter evening, from 18:01 in Aktau to 15:30 in Oskemen"
+      },
+      "thumb": "/images/blog/30-day-map-challenge-2026/day30-thumb.webp",
+      "sources": "NOAA",
+      "tools": "Procreate"
+    }
+  ]
+}

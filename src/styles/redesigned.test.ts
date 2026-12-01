@@ -67,6 +67,8 @@ export const REDESIGNED: string[] = [
   'src/components/Compare/Compare.tsx',
   'src/components/DownloadCard/DownloadCard.tsx',
   'src/data/gta-palettes.ts',
+  'src/components/MapChallenge/MapChallenge.tsx',
+  'src/data/map-challenge-2026.ts',
 ];
 
 const BANNED: RegExp[] = [
