@@ -70,6 +70,13 @@
     "variants": [],
     "og": "/og/projects-chess-map-opening-desktop.jpg"
   },
+  "/images/projects/child-marriage-bans/asia.webp": {
+    "width": 1080,
+    "variants": [
+      640
+    ],
+    "og": "/og/projects-child-marriage-bans-asia.jpg"
+  },
   "/images/projects/coral-city-roads/cover.webp": {
     "width": 1200,
     "variants": [
@@ -238,6 +245,15 @@
     "width": 717,
     "variants": [],
     "og": "/og/projects-tropical-night-preview.jpg"
+  },
+  "/images/projects/ukraine-land-loss/europe.webp": {
+    "width": 1600,
+    "variants": [
+      640,
+      960,
+      1280
+    ],
+    "og": "/og/projects-ukraine-land-loss-europe.jpg"
   },
   "/images/projects/who-comes-third-akmola/cover.webp": {
     "width": 1400,

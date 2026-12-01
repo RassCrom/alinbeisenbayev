@@ -2,6 +2,28 @@
   "_note": "Written by scripts/gallery.py. Edit title, series, date, offers, workSlug or add \"hidden\": true — those edits survive re-runs.",
   "items": [
     {
+      "id": "every-land-armenia-ever-ruled",
+      "key": "./every land armenia ever ruled:image",
+      "title": "Every land Armenia ever ruled",
+      "offers": [
+        "custom-maps",
+        "data-journalism"
+      ],
+      "date": "2026-12-01",
+      "kind": "image",
+      "width": 1080,
+      "height": 1350,
+      "src": "/gallery/every-land-armenia-ever-ruled-92b113.webp",
+      "variants": [
+        480
+      ],
+      "source": {
+        "path": "Every Land Armenia Ever Ruled.png",
+        "size": 2063901,
+        "mtime": 1796121651
+      }
+    },
+    {
       "id": "oregon-fires-2024-vs-2026-portrait",
       "key": "./oregon_fires_2024_vs_2026_portrait:video",
       "title": "Oregon fires, 2024 and 2026",
@@ -64,7 +86,8 @@
         "path": "uzbekistan_river_pulse_paper_1080x1350_60fps.mp4",
         "size": 16436835,
         "mtime": 1789745137
-      }
+      },
+      "hidden": true
     },
     {
       "id": "beni-meander",
@@ -85,7 +108,8 @@
         "path": "beni_meander_1080x1350.mp4",
         "size": 1690353,
         "mtime": 1789649705
-      }
+      },
+      "hidden": true
     },
     {
       "id": "austria-population-mountains-worldpop-2025-sst",
@@ -159,27 +183,6 @@
       }
     },
     {
-      "id": "vanishing-ranges",
-      "key": "./vanishing_ranges:video",
-      "title": "Vanishing ranges",
-      "offers": [
-        "data-visualization"
-      ],
-      "date": "2026-09-16",
-      "kind": "video",
-      "width": 1080,
-      "height": 1920,
-      "src": "/gallery/vanishing-ranges-b967ff.mp4",
-      "poster": "/gallery/vanishing-ranges-b967ff-poster.webp",
-      "preview": "/gallery/vanishing-ranges-b967ff-loop.mp4",
-      "duration": 29.2,
-      "source": {
-        "path": "vanishing_ranges.mp4",
-        "size": 4096788,
-        "mtime": 1789510216
-      }
-    },
-    {
       "id": "warming-united-states-map",
       "key": "./warming_united-states_map:video",
       "title": "The warming of the United States",
@@ -198,6 +201,28 @@
         "path": "warming_united-states_map.mp4",
         "size": 47560620,
         "mtime": 1789565092
+      },
+      "hidden": true
+    },
+    {
+      "id": "vanishing-ranges",
+      "key": "./vanishing_ranges:video",
+      "title": "Vanishing ranges",
+      "offers": [
+        "data-visualization"
+      ],
+      "date": "2026-09-16",
+      "kind": "video",
+      "width": 1080,
+      "height": 1920,
+      "src": "/gallery/vanishing-ranges-b967ff.mp4",
+      "poster": "/gallery/vanishing-ranges-b967ff-poster.webp",
+      "preview": "/gallery/vanishing-ranges-b967ff-loop.mp4",
+      "duration": 29.2,
+      "source": {
+        "path": "vanishing_ranges.mp4",
+        "size": 4096788,
+        "mtime": 1789510216
       }
     },
     {
@@ -242,7 +267,8 @@
         "path": "forest_1992_2020.mp4",
         "size": 18657304,
         "mtime": 1789392748
-      }
+      },
+      "hidden": true
     },
     {
       "id": "metro-animation-lausanne-2",
@@ -308,7 +334,8 @@
         "path": "tsunami_tohoku_preview.png",
         "size": 780604,
         "mtime": 1789396327
-      }
+      },
+      "hidden": true
     },
     {
       "id": "zurich-v2-years-3d",
@@ -331,27 +358,6 @@
         "path": "zurich_v2_years_3d.mp4",
         "size": 65684900,
         "mtime": 1789384859
-      }
-    },
-    {
-      "id": "5-germany-unrest-v2-4x5",
-      "key": "./5 germany_unrest_v2_4x5:video",
-      "title": "Unrest in Germany",
-      "offers": [
-        "data-journalism"
-      ],
-      "date": "2026-09-13",
-      "kind": "video",
-      "width": 1080,
-      "height": 1350,
-      "src": "/gallery/5-germany-unrest-v2-4x5-958a57.mp4",
-      "poster": "/gallery/5-germany-unrest-v2-4x5-958a57-poster.webp",
-      "preview": "/gallery/5-germany-unrest-v2-4x5-958a57-loop.mp4",
-      "duration": 25.0,
-      "source": {
-        "path": "5 germany_unrest_v2_4x5.mp4",
-        "size": 6458159,
-        "mtime": 1789287328
       }
     },
     {
@@ -417,6 +423,28 @@
         "path": "first-voyage-around-the-world-dark.mp4",
         "size": 37063905,
         "mtime": 1789251081
+      },
+      "hidden": true
+    },
+    {
+      "id": "5-germany-unrest-v2-4x5",
+      "key": "./5 germany_unrest_v2_4x5:video",
+      "title": "Unrest in Germany",
+      "offers": [
+        "data-journalism"
+      ],
+      "date": "2026-09-13",
+      "kind": "video",
+      "width": 1080,
+      "height": 1350,
+      "src": "/gallery/5-germany-unrest-v2-4x5-958a57.mp4",
+      "poster": "/gallery/5-germany-unrest-v2-4x5-958a57-poster.webp",
+      "preview": "/gallery/5-germany-unrest-v2-4x5-958a57-loop.mp4",
+      "duration": 25.0,
+      "source": {
+        "path": "5 germany_unrest_v2_4x5.mp4",
+        "size": 6458159,
+        "mtime": 1789287328
       },
       "hidden": true
     },
@@ -612,7 +640,8 @@
         "path": "warming_kazakhstan.mp4",
         "size": 20347160,
         "mtime": 1788771222
-      }
+      },
+      "hidden": true
     },
     {
       "id": "at-rail-travel-20260904-experiment",
@@ -723,7 +752,8 @@
         "path": "germany_flight_movement_1080x1350.mp4",
         "size": 11238593,
         "mtime": 1788097526
-      }
+      },
+      "hidden": true
     },
     {
       "id": "switzerland-train-movement-real-delays-aug25",
@@ -810,7 +840,8 @@
         "path": "kazakhstan_lightning_2025.mp4",
         "size": 1671156,
         "mtime": 1788000792
-      }
+      },
+      "hidden": true
     },
     {
       "id": "coral-city-roads-almaty",
@@ -832,7 +863,8 @@
         "path": "coral-city-roads/almaty.mp4",
         "size": 2471416,
         "mtime": 1784293126
-      }
+      },
+      "hidden": true
     },
     {
       "id": "2-dogs-vienna-map",

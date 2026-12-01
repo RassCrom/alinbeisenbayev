@@ -1,6 +1,240 @@
 {
   "projects": [
     {
+      "id": "ukraine-land-loss",
+      "slug": "ukraine-land-loss",
+      "title": "If Europe Lost as Much as Ukraine",
+      "tagline": "Russia holds about 19% of Ukraine. The same share, cut from other European countries",
+      "status": "complete",
+      "featured": false,
+      "type": "static-map",
+      "category": "social media",
+      "offers": [
+        "data-journalism",
+        "custom-maps"
+      ],
+      "keywords": [
+        "Ukraine",
+        "Russia",
+        "war",
+        "territory",
+        "Europe Magazine",
+        "series"
+      ],
+      "role": "solo",
+      "startDate": "2026-11",
+      "endDate": "2026-11",
+      "awards": [],
+      "coverImage": "/images/projects/ukraine-land-loss/europe.webp",
+      "context": "Made for Europe Magazine. On 26 November 2026 Russia held about 19% of Ukraine's land, by the DeepState map. Each map takes the same share from another country, whole regions at a time, starting from the side that faces Moscow. One more compares the occupied area, 117,000 km², with all of Bulgaria.",
+      "idea": "",
+      "design": "Europe Magazine's house style: condensed headlines, a light grey ground and one red for the lost land.",
+      "inspiration": "",
+      "process": [],
+      "outcome": "",
+      "stack": [],
+      "liveUrl": null,
+      "codeUrl": null,
+      "gallery": [
+        {
+          "url": "/images/projects/ukraine-land-loss/europe.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Europe",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/bulgaria.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Russian-held Ukraine and Bulgaria",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/germany.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Germany",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/france.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "France",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/united-kingdom.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "United Kingdom",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/poland.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Poland",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/italy.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Italy",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/spain.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Spain",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/greece.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Greece",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/ukraine-land-loss/turkiye.webp",
+          "width": 1600,
+          "height": 2000,
+          "caption": "Türkiye",
+          "type": "print"
+        }
+      ],
+      "videos": [],
+      "geography": {
+        "origin": {
+          "lat": 48.2082,
+          "lng": 16.3738,
+          "label": "Vienna, Austria"
+        },
+        "contexts": [
+          {
+            "connectionType": "point",
+            "lat": 48.3794,
+            "lng": 31.1656,
+            "label": "Ukraine"
+          }
+        ]
+      },
+      "sourceNote": {
+        "sources": [
+          "DeepState map",
+          "Eurostat NUTS 2021",
+          "Eurostat GISCO"
+        ]
+      }
+    },
+    {
+      "id": "child-marriage-bans",
+      "slug": "child-marriage-bans",
+      "title": "Where Marriage Before 18 Is Banned",
+      "tagline": "One map per continent: the countries that allow no marriage under 18, and the year each ban took effect",
+      "status": "complete",
+      "featured": false,
+      "type": "static-map",
+      "category": "social media",
+      "offers": [
+        "data-journalism",
+        "custom-maps"
+      ],
+      "keywords": [
+        "child marriage",
+        "law",
+        "human rights",
+        "continents",
+        "series"
+      ],
+      "role": "solo",
+      "startDate": "2026-11",
+      "endDate": "2026-11",
+      "awards": [],
+      "coverImage": "/images/projects/child-marriage-bans/asia.webp",
+      "context": "Six maps, one for each continent, as of 30 November 2026. Blue countries ban marriage before 18 with no exceptions. The rest still allow it with parental consent, a court's permission or under religious law, and each map names the lowest age the law allows there.",
+      "idea": "",
+      "design": "Cream paper, one blue for a full ban, pale orange for everything else and a hatch where the law is unclear. Every ban carries the year it came into force, so the maps also read as a timeline.",
+      "inspiration": "",
+      "process": [],
+      "outcome": "",
+      "stack": [],
+      "liveUrl": null,
+      "codeUrl": null,
+      "gallery": [
+        {
+          "url": "/images/projects/child-marriage-bans/africa.webp",
+          "width": 1080,
+          "height": 1440,
+          "caption": "Africa",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/child-marriage-bans/asia.webp",
+          "width": 1080,
+          "height": 1440,
+          "caption": "Asia",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/child-marriage-bans/europe.webp",
+          "width": 1080,
+          "height": 1440,
+          "caption": "Europe",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/child-marriage-bans/north-america.webp",
+          "width": 1080,
+          "height": 1440,
+          "caption": "North America",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/child-marriage-bans/south-america.webp",
+          "width": 1080,
+          "height": 1440,
+          "caption": "South America",
+          "type": "print"
+        },
+        {
+          "url": "/images/projects/child-marriage-bans/oceania.webp",
+          "width": 1080,
+          "height": 1440,
+          "caption": "Oceania",
+          "type": "print"
+        }
+      ],
+      "videos": [],
+      "geography": {
+        "origin": {
+          "lat": 48.2082,
+          "lng": 16.3738,
+          "label": "Vienna, Austria"
+        },
+        "contexts": [
+          {
+            "connectionType": "point",
+            "lat": 20.0,
+            "lng": 0.0,
+            "label": "World"
+          }
+        ]
+      },
+      "sourceNote": {
+        "sources": [
+          "National laws",
+          "Girls Not Brides",
+          "UNICEF",
+          "Natural Earth"
+        ]
+      }
+    },
+    {
       "id": "orhon-stories",
       "slug": "orhon-stories",
       "title": "Orhon Stories (Stories about Asia)",
@@ -1713,6 +1947,7 @@
     {
       "id": "mythical-animals",
       "slug": "mythical-animals",
+      "hidden": true,
       "title": "Mythical Animals",
       "tagline": "Card-based game in the world of mythical creatures",
       "status": "complete",
@@ -2590,6 +2825,7 @@
     {
       "id": "football-leagues",
       "slug": "football-leagues",
+      "hidden": true,
       "title": "Every Club on the Map",
       "tagline": "Football leagues animated season by season: every club that ever played, region by region",
       "status": "in-progress",
